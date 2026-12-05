@@ -1,0 +1,33 @@
+{
+  "assistant_name": "BW Assistant",
+  "company_name": "Binary Works",
+  "greeting": "Hi, I'm BW Assistant. Ask me about spaces, day passes, tours or anything at Binary Works.",
+  "button_label": "",
+  "primary_color": "#000000",
+  "primary_text_color": "#FFFFFF",
+  "accent_color": "#000000",
+  "background_color": "#FFFFFF",
+  "font_family": "\"DM Sans\", \"Plus Jakarta Sans\", system-ui, -apple-system, sans-serif",
+  "logo_file": "logo.png",
+  "position": "bottom-right",
+  "quick_suggestions": [
+    "Book a tour",
+    "Day pass price",
+    "I'm a student",
+    "Meeting rooms"
+  ],
+  "support_email": "support@b-w.ai",
+  "links": {
+    "book_a_tour": "https://REPLACE_WITH_SITE/book-a-tour",
+    "contact": "https://REPLACE_WITH_SITE/contact",
+    "request_quote": "https://REPLACE_WITH_SITE/request-quote",
+    "sign_up": "https://REPLACE_WITH_SITE/register",
+    "sign_in": "https://REPLACE_WITH_SITE/auth",
+    "support": "https://REPLACE_WITH_SITE/support",
+    "memberships": "https://REPLACE_WITH_SITE/memberships",
+    "spaces": "https://REPLACE_WITH_SITE/spaces",
+    "community": "https://REPLACE_WITH_SITE/community",
+    "careers": "https://REPLACE_WITH_SITE/careers",
+    "faq": "https://REPLACE_WITH_SITE/faq"
+  }
+}

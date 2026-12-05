@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BW Assistant</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: #f8fafc;
+      color: #0f172a;
+      font-family: "DM Sans", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+    .bw-page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 96px;
+    }
+    .bw-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+    .bw-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .bw-logo {
+      height: 36px;
+      width: auto;
+      max-width: 140px;
+      object-fit: contain;
+    }
+    .bw-logo[hidden] { display: none; }
+    h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      line-height: 1.2;
+      color: #0f172a;
+    }
+    p {
+      margin: 10px 0 0;
+      color: #475569;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="bw-page">
+    <section class="bw-card">
+      <div class="bw-brand">
+        <img id="bw-logo" class="bw-logo" alt="Binary Works logo" hidden>
+        <h1 id="bw-title">Binary Works</h1>
+      </div>
+      <p>Tap the button in the corner to talk or chat with BW Assistant.</p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+      fetch("/api/config")
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (cfg) {
+          if (!cfg) { return; }
+          if (cfg.logo) {
+            var logoEl = document.getElementById("bw-logo");
+            logoEl.src = cfg.logo;
+            logoEl.hidden = false;
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
+  <script src="/widget/bw-assistant.js" data-api="" defer></script>
+</body>
+</html>

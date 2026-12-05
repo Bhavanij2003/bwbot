@@ -1,0 +1,4 @@
+Put the Binary Works logo in this folder.
+- Preferred: logo.svg (square or horizontal). Otherwise logo.png, at least 256 px tall, transparent background.
+- If you use a different file name, update "logo_file" in brand.json.
+Then fill the colours and the website address in brand.json (replace every REPLACE_ME / REPLACE_WITH_SITE).

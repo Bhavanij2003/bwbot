@@ -1,0 +1,6 @@
+file,sop_id,title,audience,department,version,last_updated,owner,notes
+SOP-001_Visitor_Management.pdf,SOP-001,Visitor Management,customer,Reception,1.2,2026-10-15,Front Office Lead,
+SOP-002_Meeting_Room_Booking.pdf,SOP-002,Meeting Room Booking and Cancellation,customer,Community,1.0,2026-09-01,Community Manager,
+SOP-014_Deposit_Verification.pdf,SOP-014,Security Deposit Verification,background,Finance,1.0,2026-08-01,Finance Manager,Only explain timelines to customers
+SOP-020_Tenant_Onboarding.pdf,SOP-020,Tenant Onboarding and Activation,background,Operations,2.1,2026-11-10,Operations Head,
+SOP-032_CCTV_Review.pdf,SOP-032,CCTV Footage Review,internal,Security,2.0,2026-09-20,Security Lead,Never used by the bot

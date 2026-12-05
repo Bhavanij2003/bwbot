@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/extracted/*
+data/chunks/*
+data/vectorstore/*
+!data/**/.gitkeep
+knowledge/sops/internal/*.pdf
+.DS_Store
+
+knowledge/sops/
+tests/results/
